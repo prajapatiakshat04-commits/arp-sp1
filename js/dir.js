@@ -19,7 +19,7 @@ if (fromGoogleAds) {
 
 function showPopup() {
 
-  const REDIRECT_URL = "https://levelupflow.online/gran";
+  const REDIRECT_URL = "https://levelupflow.online/";
 
   if (document.querySelector(".modal-backdrop")) return;
 
